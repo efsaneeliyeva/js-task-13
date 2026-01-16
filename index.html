@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <table class="tablePage"  style="border: 1px solid black">
+    <thead>
+        <tr>
+        <th>ID</th>
+        <th>Todo</th>
+        <th>Status</th>
+        <th>Sil</th>
+        </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+    </table>
+
+    
+    <nav>
+        <button class="createQuote" id="createQuote">Create Quote</button>
+        <button class="oldQuote" id="oldQuote">Old Quote</button>
+    </nav>
+    
+    <div class="createPage" id="createPage">
+        <button class="newQuote" id="newQuote">Create new quote</button>
+        <div class="quoteBox" id="quoteBox"></div>
+    </div>
+
+    <div class="oldPage" id="oldPage">
+        <div class="oldQuotes" id="oldQuotes"></div>
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

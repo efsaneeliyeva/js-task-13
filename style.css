@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.tablePage{
+    margin: 0 auto;
+    margin-top: 50px;
+    width: 80%;
+}
+.tablePage td{
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+.tablePage th{
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.delete{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+thead {
+    background-color: rgb(242, 96, 96);
+}
+.false{
+    background-color: rgb(156, 156, 156);
+
+}
+.true{
+    background-color: rgb(230, 227, 227);
+}
+
+nav {
+    margin: 0 auto;
+    margin-top: 100px;
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: rgb(206, 199, 199);
+}
+nav .createQuote{
+    background-color: yellow;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+nav .oldQuote{
+    background-color: yellow;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+.createPage{
+    width: 80%;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+.newQuote{
+    background-color: yellow;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid black;
+}
+.quoteBox{
+    width: 100%;
+    height: 150px;
+    margin-top: 20px;
+    padding: 30px 10px;
+    background-color: rgb(206, 199, 199);
+    text-align: center;
+}
+.save{
+    background-color: rgb(101, 254, 101);
+    margin: 20px 10px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-right: 20px;
+  
+}
+.cancel{
+    background-color: rgb(238, 98, 98);
+    margin: 20px 10px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-left: 20px;
+
+}
+.oldPage{
+    width: 80%;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-around;
+}
+.oldQuotes{
+    width: 100%;
+    margin-top: 20px;
+    padding: 30px 10px;
+    background-color:  rgb(206, 199, 199);
+ 
+}
+.oldQuotesss{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+  
+}
+
+.deleteBtn{
+    padding: 0 20px;  
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
